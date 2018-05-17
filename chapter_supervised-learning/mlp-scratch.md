@@ -23,7 +23,6 @@ train_iter, test_iter = gb.load_data_fashion_mnist(batch_size)
 
 多层感知机与前面介绍的[多类逻辑回归](../chapter_crashcourse/softmax-regression-scratch.md)非常类似，主要的区别是我们在输入层和输出层之间插入了一个到多个隐含层。
 
-![](../img/multilayer-perceptron.png)
 
 这里我们定义一个只有一个隐含层的模型，这个隐含层输出256个节点。
 
