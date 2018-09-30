@@ -69,7 +69,7 @@ def get_tokenized_imdb(data):  # 本函数已保存在 gluonbook 包中方便以
 现在，我们可以根据分好词的训练数据集来创建词典了。这里我们过滤了出现次数少于5的词。
 
 ```{.python .input  n=28}
-def get_vocab_imdb(data):
+def get_vocab_imdb(data):  # 本函数已保存在 gluonbook 包中方便以后使用。
     tokenized_data = get_tokenized_imdb(data)
     counter = collections.Counter([tk for st in tokenized_data for tk in st])
     return text.vocab.Vocabulary(counter, min_freq=5)
